@@ -1,0 +1,1 @@
+PASS: weighted 30/25/20/15/10 index, coverage, missing metrics, no unsupported score, recurrent degree evidence, targeted exercise, comparable group isolation, daily aggregation and per-skill averages.

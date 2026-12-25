@@ -1,0 +1,11 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const ctx=vm.createContext({console});vm.runInContext(fs.readFileSync(path.join(__dirname,'../app/src/main/assets/performance-engine.js'),'utf8'),ctx);const P=vm.runInContext('PerformanceEngine',ctx);
+let a=P.aggregate({pitch:80,modal:90,rhythm:70,transition:100,stability:60});assert.equal(a.score,82);assert.equal(a.coverage,100);
+a=P.aggregate({pitch:80,modal:null,rhythm:null,transition:null,stability:100});assert.equal(a.score,85);assert.equal(a.coverage,40);
+assert.equal(P.aggregate({stability:100}).score,null);assert.equal(P.aggregate({}).score,null);
+let p=P.evidence({events:[{name:'Mi',degree:350,referenceName:'Mi demi-bémol',reference:320,cents:10,deltaHz:2,stability:5,result:'conforme',t:0},{name:'Mi',degree:350,referenceName:'Mi demi-bémol',reference:320,cents:40,deltaHz:8,stability:7,result:'à vérifier',t:1}],scores:{score:80,parts:{transitions:null},coverage:70},stability:100,classified:100,ambiguous:50},null);
+assert.equal(p.parts.pitch,50);assert.equal(p.parts.rhythm,null);assert.equal(p.degrees[0].signed,25);assert.equal(p.degrees[0].tendency,'répétée');assert.equal(p.classCoverage,67);assert.equal(P.recommendations(p,{steps:[0,200,350,500]})[0].degree,350);
+let cfg={instrument:'Qanoun',scale:'rast',root:0,steps:[0,200,350,500],a:440,shift:0,practice:'free'};
+let k=P.groupKey(cfg,{},'x',p.parts,70,'r1');assert.notEqual(k,P.groupKey({...cfg,instrument:'Oud'}, {},'x',p.parts,70,'r1'));assert.notEqual(k,P.groupKey(cfg,{},'x',{...p.parts,rhythm:100},70,'r1'));assert.notEqual(k,P.groupKey(cfg,{},'x',p.parts,100,'r1'));
+let records=[{id:'1',date:'2026-12-21T08:00:00',performance:{score:60,coverage:70,parts:{pitch:50}}},{id:'2',date:'2026-12-21T12:00:00',performance:{score:80,coverage:70,parts:{pitch:70}}},{id:'3',date:'2026-12-22T12:00:00',performance:{score:90,coverage:70,parts:{pitch:90}}}];let series=P.periods(records,'day');assert.equal(series.length,2);assert.equal(series[0].score,70);assert.equal(series[0].parts.pitch,60);assert.equal(series[0].parts.rhythm,null);
+console.log('PASS: weighted 30/25/20/15/10 index, coverage, missing metrics, no unsupported score, recurrent degree evidence, targeted exercise, comparable group isolation, daily aggregation and per-skill averages.');

@@ -1,0 +1,9 @@
+fixture stable 29 trace 333 rapid 29 method phrase phases [('hijaz', 'estimated-mode', 'Ré', 256, 15360), ('bayati', 'estimated-mode', 'Ré', 15488, 28800)] changes [('hijaz', 'bayati', 'Ré', 'Ré', 15488)]
+same stable 29 trace 333 rapid 29 method phrase phases [('hijaz', 'estimated-mode', 'Ré', 256, 28800)] changes []
+silence stable 0 trace 0 rapid 0 method local phases [] changes []
+weak stable 30 trace 298 rapid 30 method phrase phases [('hijaz', 'estimated-mode', 'Ré', 256, 14250), ('bayati', 'estimated-mode', 'Ré', 15488, 28672)] changes [('hijaz', 'bayati', 'Ré', 'Ré', 15488)]
+transposed stable 30 trace 335 rapid 30 method phrase phases [('hijaz', 'estimated-mode', 'Ré', 256, 14378), ('bayati', 'estimated-mode', 'Sol', 15488, 28800)] changes [('hijaz', 'bayati', 'Ré', 'Sol', 15488)]
+rapid stable 28 trace 131 rapid 28 method local phases [('hijaz', 'local-mode', 'Ré', 170, 4864), ('ambiguous', 'ambiguous', None, 4906, 6144), ('bayati', 'local-mode', 'Ré', 6144, 11306)] changes [('hijaz', 'bayati', 'Ré', 'Ré', 6144)]
+rapid-same stable 28 trace 131 rapid 29 method phrase phases [('hijaz', 'estimated-mode', 'Ré', 256, 6101), ('ambiguous', 'ambiguous', None, 6101, 11306)] changes []
+mixed stable 15 trace 200 rapid 33 method local phases [('ambiguous', 'ambiguous', None, 170, 2304), ('ambiguous', 'ambiguous', None, 3882, 6400), ('ambiguous', 'ambiguous', None, 8362, 12501)] changes []
+PASS all tests without UI errors.

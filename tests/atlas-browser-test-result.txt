@@ -1,0 +1,1 @@
+PASS: atlas initial empty score, real model paths, bilingual interface, replay simulated measured notes, responsive 390px, access to exercises/history/advanced navigator, no uncaught errors.

@@ -1,0 +1,2891 @@
+{
+  "repeats": 0,
+  "returns": 2,
+  "outside": 0,
+  "ruleVersion": "2026.12.25-calibrated-modes-9",
+  "date": "2026-12-25T00:55:07.027Z",
+  "source": "fichier",
+  "config": {
+    "scale": "hijaz",
+    "label": "Hijaz · حجاز",
+    "root": 4,
+    "shift": 0,
+    "instrument": "Qanoun",
+    "practice": "free",
+    "bpm": 90,
+    "a": 440,
+    "steps": [
+      0,
+      100,
+      400,
+      500,
+      700,
+      800,
+      1000
+    ],
+    "alternates": [
+      850,
+      1050
+    ],
+    "personal": false,
+    "oriental": true,
+    "group": "ar",
+    "desc": "Jins Hijaz sur la tonique, autres ajnās possibles en haut."
+  },
+  "events": [
+    {
+      "midi": 69.62,
+      "hz": 456.0431039445419,
+      "name": "La demi-dièse 4",
+      "t": 100,
+      "end": 750,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 452.8929841231365,
+      "referenceMidi": 69.5,
+      "referenceName": "La demi-dièse 4",
+      "degree": 0,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 466.1637615180899,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 3.150119821405383,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 70.62,
+      "hz": 483.160838066302,
+      "name": "Si demi-bémol 4",
+      "t": 1040,
+      "end": 1690,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 479.82340237271336,
+      "referenceMidi": 70.5,
+      "referenceName": "Si demi-bémol 4",
+      "degree": 100,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 479.82340237271336,
+      "initialCents": 12.000000000000455,
+      "deltaHz": 3.3374356935886453,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 73.62,
+      "hz": 574.578306319124,
+      "name": "Ré demi-bémol 5",
+      "t": 1980,
+      "end": 2630,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 570.6094040464443,
+      "referenceMidi": 73.5,
+      "referenceName": "Ré demi-bémol 5",
+      "degree": 400,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 587.3295358348151,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 3.9689022726796566,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 74.62,
+      "hz": 608.7445103645821,
+      "name": "Ré demi-dièse 5",
+      "t": 2920,
+      "end": 3570,
+      "ms": 695,
+      "stability": 0.0001348699152348609,
+      "confidence": 0.9900000000000001,
+      "reference": 604.5396048815592,
+      "referenceMidi": 74.5,
+      "referenceName": "Ré demi-dièse 5",
+      "degree": 500,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 622.2539674441618,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 4.2049054830229124,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 76.62,
+      "hz": 683.2926100009151,
+      "name": "Fa demi-bémol 5",
+      "t": 3860,
+      "end": 4510,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 678.5727631794939,
+      "referenceMidi": 76.5,
+      "referenceName": "Fa demi-bémol 5",
+      "degree": 700,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 739.9888454232688,
+      "initialCents": -137.99999999999955,
+      "deltaHz": 4.719846821421243,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 77.62,
+      "hz": 723.9233029444086,
+      "name": "Fa demi-dièse 5",
+      "t": 4800,
+      "end": 5450,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 718.922799426084,
+      "referenceMidi": 77.5,
+      "referenceName": "Fa demi-dièse 5",
+      "degree": 800,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 739.9888454232688,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 5.000503518324649,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 79.61999999999999,
+      "hz": 812.576433441867,
+      "name": "Sol demi-dièse 5",
+      "t": 5740,
+      "end": 6390,
+      "ms": 695,
+      "stability": 0.00016518123698891423,
+      "confidence": 0.9900000000000001,
+      "reference": 806.9635580201107,
+      "referenceMidi": 79.5,
+      "referenceName": "Sol demi-dièse 5",
+      "degree": 1000,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 783.9908719634985,
+      "initialCents": 61.999999999999034,
+      "deltaHz": 5.612875421756371,
+      "cents": 11.999999999999034,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 81.61999999999999,
+      "hz": 912.086207889083,
+      "name": "La demi-dièse 5",
+      "t": 6680,
+      "end": 7330,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 905.785968246273,
+      "referenceMidi": 81.5,
+      "referenceName": "La demi-dièse 5",
+      "degree": 0,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 932.3275230361799,
+      "initialCents": -38.000000000000966,
+      "deltaHz": 6.30023964280997,
+      "cents": 11.999999999999034,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 79.61999999999999,
+      "hz": 812.576433441867,
+      "name": "Sol demi-dièse 5",
+      "t": 7620,
+      "end": 8270,
+      "ms": 695,
+      "stability": 0.00016518123698891423,
+      "confidence": 0.9900000000000001,
+      "reference": 806.9635580201107,
+      "referenceMidi": 79.5,
+      "referenceName": "Sol demi-dièse 5",
+      "degree": 1000,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 783.9908719634985,
+      "initialCents": 61.999999999999034,
+      "deltaHz": 5.612875421756371,
+      "cents": 11.999999999999034,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 77.62,
+      "hz": 723.9233029444086,
+      "name": "Fa demi-dièse 5",
+      "t": 8560,
+      "end": 9210,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 718.922799426084,
+      "referenceMidi": 77.5,
+      "referenceName": "Fa demi-dièse 5",
+      "degree": 800,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 739.9888454232688,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 5.000503518324649,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 76.62,
+      "hz": 683.2926100009151,
+      "name": "Fa demi-bémol 5",
+      "t": 9500,
+      "end": 10150,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 678.5727631794939,
+      "referenceMidi": 76.5,
+      "referenceName": "Fa demi-bémol 5",
+      "degree": 700,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 739.9888454232688,
+      "initialCents": -137.99999999999955,
+      "deltaHz": 4.719846821421243,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 74.62,
+      "hz": 608.7445103645821,
+      "name": "Ré demi-dièse 5",
+      "t": 10440,
+      "end": 11090,
+      "ms": 695,
+      "stability": 0.0001348699152348609,
+      "confidence": 0.9900000000000001,
+      "reference": 604.5396048815592,
+      "referenceMidi": 74.5,
+      "referenceName": "Ré demi-dièse 5",
+      "degree": 500,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 622.2539674441618,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 4.2049054830229124,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 73.62,
+      "hz": 574.578306319124,
+      "name": "Ré demi-bémol 5",
+      "t": 11380,
+      "end": 12030,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 570.6094040464443,
+      "referenceMidi": 73.5,
+      "referenceName": "Ré demi-bémol 5",
+      "degree": 400,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 587.3295358348151,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 3.9689022726796566,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 70.62,
+      "hz": 483.160838066302,
+      "name": "Si demi-bémol 4",
+      "t": 12320,
+      "end": 12970,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 479.82340237271336,
+      "referenceMidi": 70.5,
+      "referenceName": "Si demi-bémol 4",
+      "degree": 100,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 479.82340237271336,
+      "initialCents": 12.000000000000455,
+      "deltaHz": 3.3374356935886453,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 69.61999999999995,
+      "hz": 456.0431039445403,
+      "name": "La demi-dièse 4",
+      "t": 13260,
+      "end": 14850,
+      "ms": 1635,
+      "stability": 0.00033036247397782845,
+      "confidence": 0.9899999999999994,
+      "reference": 452.8929841231365,
+      "referenceMidi": 69.5,
+      "referenceName": "La demi-dièse 4",
+      "degree": 0,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 466.1637615180899,
+      "initialCents": -38.00000000000523,
+      "deltaHz": 3.1501198214037913,
+      "cents": 11.99999999999477,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 70.62,
+      "hz": 483.160838066302,
+      "name": "Si demi-bémol 4",
+      "t": 15140,
+      "end": 15790,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 479.82340237271336,
+      "referenceMidi": 70.5,
+      "referenceName": "Si demi-bémol 4",
+      "degree": 100,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 479.82340237271336,
+      "initialCents": 12.000000000000455,
+      "deltaHz": 3.3374356935886453,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 73.62,
+      "hz": 574.578306319124,
+      "name": "Ré demi-bémol 5",
+      "t": 16080,
+      "end": 16730,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 570.6094040464443,
+      "referenceMidi": 73.5,
+      "referenceName": "Ré demi-bémol 5",
+      "degree": 400,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 587.3295358348151,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 3.9689022726796566,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 74.62,
+      "hz": 608.7445103645821,
+      "name": "Ré demi-dièse 5",
+      "t": 17020,
+      "end": 17670,
+      "ms": 695,
+      "stability": 0.0001348699152348609,
+      "confidence": 0.9900000000000001,
+      "reference": 604.5396048815592,
+      "referenceMidi": 74.5,
+      "referenceName": "Ré demi-dièse 5",
+      "degree": 500,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 622.2539674441618,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 4.2049054830229124,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 76.62,
+      "hz": 683.2926100009151,
+      "name": "Fa demi-bémol 5",
+      "t": 17960,
+      "end": 18610,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 678.5727631794939,
+      "referenceMidi": 76.5,
+      "referenceName": "Fa demi-bémol 5",
+      "degree": 700,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 739.9888454232688,
+      "initialCents": -137.99999999999955,
+      "deltaHz": 4.719846821421243,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 77.62,
+      "hz": 723.9233029444086,
+      "name": "Fa demi-dièse 5",
+      "t": 18900,
+      "end": 19550,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 718.922799426084,
+      "referenceMidi": 77.5,
+      "referenceName": "Fa demi-dièse 5",
+      "degree": 800,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 739.9888454232688,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 5.000503518324649,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 79.61999999999999,
+      "hz": 812.576433441867,
+      "name": "Sol demi-dièse 5",
+      "t": 19840,
+      "end": 20490,
+      "ms": 695,
+      "stability": 0.00016518123698891423,
+      "confidence": 0.9900000000000001,
+      "reference": 806.9635580201107,
+      "referenceMidi": 79.5,
+      "referenceName": "Sol demi-dièse 5",
+      "degree": 1000,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 783.9908719634985,
+      "initialCents": 61.999999999999034,
+      "deltaHz": 5.612875421756371,
+      "cents": 11.999999999999034,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 81.61999999999999,
+      "hz": 912.086207889083,
+      "name": "La demi-dièse 5",
+      "t": 20780,
+      "end": 21430,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 905.785968246273,
+      "referenceMidi": 81.5,
+      "referenceName": "La demi-dièse 5",
+      "degree": 0,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 932.3275230361799,
+      "initialCents": -38.000000000000966,
+      "deltaHz": 6.30023964280997,
+      "cents": 11.999999999999034,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 79.61999999999999,
+      "hz": 812.576433441867,
+      "name": "Sol demi-dièse 5",
+      "t": 21720,
+      "end": 22370,
+      "ms": 695,
+      "stability": 0.00016518123698891423,
+      "confidence": 0.9900000000000001,
+      "reference": 806.9635580201107,
+      "referenceMidi": 79.5,
+      "referenceName": "Sol demi-dièse 5",
+      "degree": 1000,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 783.9908719634985,
+      "initialCents": 61.999999999999034,
+      "deltaHz": 5.612875421756371,
+      "cents": 11.999999999999034,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 77.62,
+      "hz": 723.9233029444086,
+      "name": "Fa demi-dièse 5",
+      "t": 22660,
+      "end": 23310,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 718.922799426084,
+      "referenceMidi": 77.5,
+      "referenceName": "Fa demi-dièse 5",
+      "degree": 800,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 739.9888454232688,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 5.000503518324649,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 76.62,
+      "hz": 683.2926100009151,
+      "name": "Fa demi-bémol 5",
+      "t": 23600,
+      "end": 24250,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 678.5727631794939,
+      "referenceMidi": 76.5,
+      "referenceName": "Fa demi-bémol 5",
+      "degree": 700,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 739.9888454232688,
+      "initialCents": -137.99999999999955,
+      "deltaHz": 4.719846821421243,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 74.62,
+      "hz": 608.7445103645821,
+      "name": "Ré demi-dièse 5",
+      "t": 24540,
+      "end": 25190,
+      "ms": 695,
+      "stability": 0.0001348699152348609,
+      "confidence": 0.9900000000000001,
+      "reference": 604.5396048815592,
+      "referenceMidi": 74.5,
+      "referenceName": "Ré demi-dièse 5",
+      "degree": 500,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 622.2539674441618,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 4.2049054830229124,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 73.62,
+      "hz": 574.578306319124,
+      "name": "Ré demi-bémol 5",
+      "t": 25480,
+      "end": 26130,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 570.6094040464443,
+      "referenceMidi": 73.5,
+      "referenceName": "Ré demi-bémol 5",
+      "degree": 400,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 587.3295358348151,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 3.9689022726796566,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 70.62,
+      "hz": 483.160838066302,
+      "name": "Si demi-bémol 4",
+      "t": 26420,
+      "end": 27070,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 479.82340237271336,
+      "referenceMidi": 70.5,
+      "referenceName": "Si demi-bémol 4",
+      "degree": 100,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 479.82340237271336,
+      "initialCents": 12.000000000000455,
+      "deltaHz": 3.3374356935886453,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    },
+    {
+      "midi": 69.62,
+      "hz": 456.0431039445419,
+      "name": "La demi-dièse 4",
+      "t": 27360,
+      "end": 28010,
+      "ms": 695,
+      "stability": 0,
+      "confidence": 0.9900000000000001,
+      "reference": 452.8929841231365,
+      "referenceMidi": 69.5,
+      "referenceName": "La demi-dièse 4",
+      "degree": 0,
+      "alternate": false,
+      "referenceContext": "Hijaz · حجاز",
+      "initialReference": 466.1637615180899,
+      "initialCents": -37.999999999999545,
+      "deltaHz": 3.150119821405383,
+      "cents": 12.000000000000455,
+      "tolerance": 30,
+      "result": "conforme"
+    }
+  ],
+  "usage": [
+    {
+      "id": "ambiguous",
+      "name": "Ambigu / non classé",
+      "ms": 21095,
+      "pct": null
+    }
+  ],
+  "segments": [
+    {
+      "id": "ambiguous",
+      "name": "Ambigu / non classé",
+      "offset": null,
+      "start": 100,
+      "end": 28010,
+      "ms": 21095,
+      "confidence": null,
+      "choices": [],
+      "characteristic": []
+    }
+  ],
+  "transitions": [],
+  "classified": 0,
+  "ambiguous": 21095,
+  "dominant": null,
+  "hypotheses": [
+    {
+      "id": "hijaz",
+      "name": "Hijaz · حجاز",
+      "score": 58,
+      "match": 59,
+      "cover": 57,
+      "pivot": true,
+      "rest": false,
+      "lower": true,
+      "upper": true,
+      "tonic": "Ré",
+      "ajnas": [
+        {
+          "name": "Hijaz",
+          "offset": 0
+        },
+        {
+          "name": "Nahawand",
+          "offset": 500
+        },
+        {
+          "name": "Rast supérieur",
+          "offset": 500
+        }
+      ]
+    },
+    {
+      "id": "tn_sika",
+      "name": "Sika tunisien · سيكاه",
+      "score": 54,
+      "match": 53,
+      "cover": 57,
+      "pivot": true,
+      "rest": false,
+      "lower": true,
+      "upper": true,
+      "tonic": "Ré",
+      "ajnas": [
+        {
+          "name": "Sikah",
+          "offset": 0
+        },
+        {
+          "name": "Rast supérieur",
+          "offset": 350
+        },
+        {
+          "name": "Nahawand",
+          "offset": 350
+        }
+      ]
+    },
+    {
+      "id": "sikah",
+      "name": "Sikah · سيكاه",
+      "score": 54,
+      "match": 53,
+      "cover": 57,
+      "pivot": true,
+      "rest": false,
+      "lower": true,
+      "upper": true,
+      "tonic": "Ré",
+      "ajnas": [
+        {
+          "name": "Sikah",
+          "offset": 0
+        },
+        {
+          "name": "Rast supérieur",
+          "offset": 350
+        },
+        {
+          "name": "Rast",
+          "offset": 850
+        }
+      ]
+    },
+    {
+      "id": "kurd",
+      "name": "Kurd · كرد",
+      "score": 50,
+      "match": 46,
+      "cover": 57,
+      "pivot": true,
+      "rest": false,
+      "lower": true,
+      "upper": true,
+      "tonic": "Ré",
+      "ajnas": [
+        {
+          "name": "Kurd",
+          "offset": 0
+        },
+        {
+          "name": "Nahawand",
+          "offset": 500
+        }
+      ]
+    }
+  ],
+  "confidenceMargin": 4,
+  "uncertain": true,
+  "quality": {
+    "stableMs": 21095,
+    "duration": 28010,
+    "coverage": 75,
+    "complex": 0,
+    "unique": 7,
+    "adequate": true,
+    "reason": "adequate"
+  },
+  "tonicEstimate": {
+    "root": 19,
+    "name": "La demi-dièse",
+    "score": 100,
+    "match": 100,
+    "tonicHits": 5,
+    "rest": true,
+    "margin": 22,
+    "selected": false
+  },
+  "modalCandidates": [],
+  "modePath": {
+    "segments": [
+      {
+        "id": "hijaz",
+        "name": "Hijaz · حجاز",
+        "root": 19,
+        "tonic": "La demi-dièse",
+        "score": 100,
+        "margin": 10,
+        "steps": [
+          0,
+          100,
+          400,
+          500,
+          700,
+          800,
+          1000
+        ],
+        "alternates": [
+          850,
+          1050
+        ],
+        "shift": 0,
+        "start": 100,
+        "end": 28010,
+        "kind": "estimated-mode",
+        "firstEvidence": 100
+      }
+    ],
+    "transitions": [],
+    "method": "phrase",
+    "rapidCount": 30,
+    "local": {
+      "segments": [
+        {
+          "id": "hijaz",
+          "name": "Hijaz · حجاز",
+          "group": "ar",
+          "steps": [
+            0,
+            100,
+            400,
+            500,
+            700,
+            800,
+            1000
+          ],
+          "alternates": [
+            850,
+            1050
+          ],
+          "shift": 0,
+          "root": 19,
+          "tonic": "La demi-dièse",
+          "score": 96,
+          "fit": 1,
+          "cover": 0.7142857142857143,
+          "low": 3,
+          "match": 100,
+          "start": 0,
+          "end": 5450,
+          "kind": "local-mode",
+          "margin": 13
+        },
+        {
+          "id": "ambiguous",
+          "name": "Indéterminé",
+          "start": 5640,
+          "end": 9210,
+          "kind": "ambiguous",
+          "score": null
+        },
+        {
+          "id": "hijaz",
+          "name": "Hijaz · حجاز",
+          "group": "ar",
+          "steps": [
+            0,
+            100,
+            400,
+            500,
+            700,
+            800,
+            1000
+          ],
+          "alternates": [
+            850,
+            1050
+          ],
+          "shift": 0,
+          "root": 19,
+          "tonic": "La demi-dièse",
+          "score": 94,
+          "fit": 1,
+          "cover": 1,
+          "low": 3,
+          "match": 100,
+          "start": 9400,
+          "end": 20490,
+          "kind": "local-mode",
+          "margin": 13
+        },
+        {
+          "id": "ambiguous",
+          "name": "Indéterminé",
+          "start": 20680,
+          "end": 22370,
+          "kind": "ambiguous",
+          "score": null
+        },
+        {
+          "id": "hijaz",
+          "name": "Hijaz · حجاز",
+          "group": "ar",
+          "steps": [
+            0,
+            100,
+            400,
+            500,
+            700,
+            800,
+            1000
+          ],
+          "alternates": [
+            850,
+            1050
+          ],
+          "shift": 0,
+          "root": 19,
+          "tonic": "La demi-dièse",
+          "score": 96,
+          "fit": 1,
+          "cover": 0.8571428571428571,
+          "low": 2,
+          "match": 100,
+          "start": 22560,
+          "end": 28010,
+          "kind": "local-mode",
+          "margin": 13
+        }
+      ],
+      "transitions": [],
+      "autoTonic": {
+        "root": 19,
+        "name": "La demi-dièse",
+        "ms": 3530,
+        "hits": 5
+      }
+    }
+  },
+  "pitchTrace": [
+    [
+      0,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      100,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      200,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      300,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      400,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      500,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      600,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      700,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      940,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      1040,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      1140,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      1240,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      1340,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      1440,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      1540,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      1640,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      1880,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      1980,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      2080,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      2180,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      2280,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      2380,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      2480,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      2580,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      2820,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      2920,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      3020,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      3120,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      3220,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      3320,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      3420,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      3520,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      3760,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      3860,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      3960,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      4060,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      4160,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      4260,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      4360,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      4460,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      4700,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      4800,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      4900,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      5000,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      5100,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      5200,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      5300,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      5400,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      5640,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      5740,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      5840,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      5940,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      6040,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      6140,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      6240,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      6340,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      6580,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      6680,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      6780,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      6880,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      6980,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      7080,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      7180,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      7280,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      7520,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      7620,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      7720,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      7820,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      7920,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      8020,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      8120,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      8220,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      8460,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      8560,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      8660,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      8760,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      8860,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      8960,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      9060,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      9160,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      9400,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      9500,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      9600,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      9700,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      9800,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      9900,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      10000,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      10100,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      10340,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      10440,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      10540,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      10640,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      10740,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      10840,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      10940,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      11040,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      11280,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      11380,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      11480,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      11580,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      11680,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      11780,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      11880,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      11980,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      12220,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      12320,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      12420,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      12520,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      12620,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      12720,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      12820,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      12920,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      13160,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      13260,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      13360,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      13460,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      13560,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      13660,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      13760,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      13860,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      14100,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      14200,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      14300,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      14400,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      14500,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      14600,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      14700,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      14800,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      15040,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      15140,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      15240,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      15340,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      15440,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      15540,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      15640,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      15740,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      15980,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      16080,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      16180,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      16280,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      16380,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      16480,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      16580,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      16680,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      16920,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      17020,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      17120,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      17220,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      17320,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      17420,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      17520,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      17620,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      17860,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      17960,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      18060,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      18160,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      18260,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      18360,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      18460,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      18560,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      18800,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      18900,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      19000,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      19100,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      19200,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      19300,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      19400,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      19500,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      19740,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      19840,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      19940,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      20040,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      20140,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      20240,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      20340,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      20440,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      20680,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      20780,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      20880,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      20980,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      21080,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      21180,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      21280,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      21380,
+      81.62,
+      0.99,
+      0
+    ],
+    [
+      21620,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      21720,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      21820,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      21920,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      22020,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      22120,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      22220,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      22320,
+      79.62,
+      0.99,
+      0
+    ],
+    [
+      22560,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      22660,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      22760,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      22860,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      22960,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      23060,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      23160,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      23260,
+      77.62,
+      0.99,
+      0
+    ],
+    [
+      23500,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      23600,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      23700,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      23800,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      23900,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      24000,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      24100,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      24200,
+      76.62,
+      0.99,
+      0
+    ],
+    [
+      24440,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      24540,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      24640,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      24740,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      24840,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      24940,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      25040,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      25140,
+      74.62,
+      0.99,
+      0
+    ],
+    [
+      25380,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      25480,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      25580,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      25680,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      25780,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      25880,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      25980,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      26080,
+      73.62,
+      0.99,
+      0
+    ],
+    [
+      26320,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      26420,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      26520,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      26620,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      26720,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      26820,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      26920,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      27020,
+      70.62,
+      0.99,
+      0
+    ],
+    [
+      27260,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      27360,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      27460,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      27560,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      27660,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      27760,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      27860,
+      69.62,
+      0.99,
+      0
+    ],
+    [
+      27960,
+      69.62,
+      0.99,
+      0
+    ]
+  ],
+  "frameDiagnostics": {
+    "quiet": 0,
+    "noPitch": 0,
+    "complex": 0,
+    "admitted": 480
+  },
+  "referenceMode": "Hijaz · حجاز",
+  "scores": {
+    "parts": {
+      "degrees": 86,
+      "transitions": null,
+      "phrases": 86,
+      "conclusions": 50
+    },
+    "score": 78,
+    "coverage": 70
+  },
+  "weights": {
+    "degrees": 35,
+    "transitions": 30,
+    "phrases": 20,
+    "conclusions": 15
+  },
+  "stability": 100,
+  "complexFrames": 0,
+  "totalFrames": 480,
+  "alternatives": [
+    {
+      "title": "Phrase de retour à la tonique",
+      "explanation": "Exercice original utilisant les degrés du modèle, à interpréter librement.",
+      "notes": [
+        {
+          "name": "Ré 4",
+          "hz": 293.6647679174076
+        },
+        {
+          "name": "Mi♭ 4",
+          "hz": 311.1269837220809
+        },
+        {
+          "name": "Fa♯ 4",
+          "hz": 369.9944227116344
+        },
+        {
+          "name": "Mi♭ 4",
+          "hz": 311.1269837220809
+        },
+        {
+          "name": "Ré 4",
+          "hz": 293.6647679174076
+        }
+      ],
+      "compatibility": 100
+    },
+    {
+      "title": "Varier la conclusion",
+      "explanation": "Explorer une descente par degrés voisins jusqu’au repère principal.",
+      "notes": [
+        {
+          "name": "Sol 4",
+          "hz": 391.99543598174927
+        },
+        {
+          "name": "Fa♯ 4",
+          "hz": 369.9944227116344
+        },
+        {
+          "name": "Mi♭ 4",
+          "hz": 311.1269837220809
+        },
+        {
+          "name": "Ré 4",
+          "hz": 293.6647679174076
+        }
+      ],
+      "compatibility": 100
+    }
+  ],
+  "settings": {
+    "weights": {
+      "degrees": 35,
+      "transitions": 30,
+      "phrases": 20,
+      "conclusions": 15
+    },
+    "tolerances": {},
+    "customEdges": []
+  },
+  "duration": 28010,
+  "modalChoice": null,
+  "performance": {
+    "version": "2026.12.23-performance-4",
+    "parts": {
+      "pitch": 100,
+      "modal": 78,
+      "rhythm": null,
+      "transition": null,
+      "stability": 100
+    },
+    "score": 92,
+    "coverage": 65,
+    "mask": "pitch|modal|stability",
+    "quality": {
+      "stableMs": 21095,
+      "duration": 28010,
+      "coverage": 75,
+      "complex": 0,
+      "unique": 7,
+      "adequate": true,
+      "reason": "adequate"
+    },
+    "noteCount": 29,
+    "referenceCount": 29,
+    "classifiedMs": 0,
+    "ambiguousMs": 21095,
+    "classCoverage": 0,
+    "degrees": [
+      {
+        "degree": 100,
+        "name": "Si demi-bémol 4",
+        "frequency": 479.82340237271336,
+        "context": "Hijaz · حجاز",
+        "total": 4,
+        "good": 4,
+        "pct": 100,
+        "signed": 12.000000000000455,
+        "absolute": 12.000000000000455,
+        "meanHz": 3.3374356935886453,
+        "sigma": 0,
+        "times": [
+          1040,
+          12320,
+          15140,
+          26420
+        ],
+        "alternate": false,
+        "tendency": "répétée"
+      },
+      {
+        "degree": 400,
+        "name": "Ré demi-bémol 5",
+        "frequency": 570.6094040464443,
+        "context": "Hijaz · حجاز",
+        "total": 4,
+        "good": 4,
+        "pct": 100,
+        "signed": 12.000000000000455,
+        "absolute": 12.000000000000455,
+        "meanHz": 3.9689022726796566,
+        "sigma": 0,
+        "times": [
+          1980,
+          11380,
+          16080,
+          25480
+        ],
+        "alternate": false,
+        "tendency": "répétée"
+      },
+      {
+        "degree": 500,
+        "name": "Ré demi-dièse 5",
+        "frequency": 604.5396048815592,
+        "context": "Hijaz · حجاز",
+        "total": 4,
+        "good": 4,
+        "pct": 100,
+        "signed": 12.000000000000455,
+        "absolute": 12.000000000000455,
+        "meanHz": 4.2049054830229124,
+        "sigma": 0.0001348699152348609,
+        "times": [
+          2920,
+          10440,
+          17020,
+          24540
+        ],
+        "alternate": false,
+        "tendency": "répétée"
+      },
+      {
+        "degree": 700,
+        "name": "Fa demi-bémol 5",
+        "frequency": 678.5727631794939,
+        "context": "Hijaz · حجاز",
+        "total": 4,
+        "good": 4,
+        "pct": 100,
+        "signed": 12.000000000000455,
+        "absolute": 12.000000000000455,
+        "meanHz": 4.719846821421243,
+        "sigma": 0,
+        "times": [
+          3860,
+          9500,
+          17960,
+          23600
+        ],
+        "alternate": false,
+        "tendency": "répétée"
+      },
+      {
+        "degree": 800,
+        "name": "Fa demi-dièse 5",
+        "frequency": 718.922799426084,
+        "context": "Hijaz · حجاز",
+        "total": 4,
+        "good": 4,
+        "pct": 100,
+        "signed": 12.000000000000455,
+        "absolute": 12.000000000000455,
+        "meanHz": 5.000503518324649,
+        "sigma": 0,
+        "times": [
+          4800,
+          8560,
+          18900,
+          22660
+        ],
+        "alternate": false,
+        "tendency": "répétée"
+      },
+      {
+        "degree": 1000,
+        "name": "Sol demi-dièse 5",
+        "frequency": 806.9635580201107,
+        "context": "Hijaz · حجاز",
+        "total": 4,
+        "good": 4,
+        "pct": 100,
+        "signed": 11.999999999999034,
+        "absolute": 11.999999999999034,
+        "meanHz": 5.612875421756371,
+        "sigma": 0.00016518123698891423,
+        "times": [
+          5740,
+          7620,
+          19840,
+          21720
+        ],
+        "alternate": false,
+        "tendency": "répétée"
+      },
+      {
+        "degree": 0,
+        "name": "La demi-dièse 4",
+        "frequency": 452.8929841231365,
+        "context": "Hijaz · حجاز",
+        "total": 5,
+        "good": 5,
+        "pct": 100,
+        "signed": 11.99999999999875,
+        "absolute": 11.99999999999875,
+        "meanHz": 4.4101677499669,
+        "sigma": 6.607249479556569e-05,
+        "times": [
+          100,
+          6680,
+          13260,
+          20780,
+          27360
+        ],
+        "alternate": false,
+        "tendency": "répétée"
+      }
+    ],
+    "exercise": null,
+    "modalCoverage": 70
+  },
+  "historyRecord": {
+    "v": 4,
+    "date": "2026-12-25T00:55:07.027Z",
+    "instrument": "Qanoun",
+    "scale": "Hijaz · حجاز",
+    "rootName": "Ré",
+    "practice": "free",
+    "notes": 29,
+    "pitch": 14,
+    "scaleScore": 86,
+    "rhythm": null,
+    "seconds": 28,
+    "exerciseName": "Analyse de fichier",
+    "performance": {
+      "version": "2026.12.23-performance-4",
+      "parts": {
+        "pitch": 100,
+        "modal": 78,
+        "rhythm": null,
+        "transition": null,
+        "stability": 100
+      },
+      "score": 92,
+      "coverage": 65,
+      "mask": "pitch|modal|stability",
+      "quality": {
+        "stableMs": 21095,
+        "duration": 28010,
+        "coverage": 75,
+        "complex": 0,
+        "unique": 7,
+        "adequate": true,
+        "reason": "adequate"
+      },
+      "noteCount": 29,
+      "referenceCount": 29,
+      "classifiedMs": 0,
+      "ambiguousMs": 21095,
+      "classCoverage": 0,
+      "degrees": [
+        {
+          "degree": 100,
+          "name": "Si demi-bémol 4",
+          "frequency": 479.82340237271336,
+          "context": "Hijaz · حجاز",
+          "total": 4,
+          "good": 4,
+          "pct": 100,
+          "signed": 12.000000000000455,
+          "absolute": 12.000000000000455,
+          "meanHz": 3.3374356935886453,
+          "sigma": 0,
+          "times": [
+            1040,
+            12320,
+            15140,
+            26420
+          ],
+          "alternate": false,
+          "tendency": "répétée"
+        },
+        {
+          "degree": 400,
+          "name": "Ré demi-bémol 5",
+          "frequency": 570.6094040464443,
+          "context": "Hijaz · حجاز",
+          "total": 4,
+          "good": 4,
+          "pct": 100,
+          "signed": 12.000000000000455,
+          "absolute": 12.000000000000455,
+          "meanHz": 3.9689022726796566,
+          "sigma": 0,
+          "times": [
+            1980,
+            11380,
+            16080,
+            25480
+          ],
+          "alternate": false,
+          "tendency": "répétée"
+        },
+        {
+          "degree": 500,
+          "name": "Ré demi-dièse 5",
+          "frequency": 604.5396048815592,
+          "context": "Hijaz · حجاز",
+          "total": 4,
+          "good": 4,
+          "pct": 100,
+          "signed": 12.000000000000455,
+          "absolute": 12.000000000000455,
+          "meanHz": 4.2049054830229124,
+          "sigma": 0.0001348699152348609,
+          "times": [
+            2920,
+            10440,
+            17020,
+            24540
+          ],
+          "alternate": false,
+          "tendency": "répétée"
+        },
+        {
+          "degree": 700,
+          "name": "Fa demi-bémol 5",
+          "frequency": 678.5727631794939,
+          "context": "Hijaz · حجاز",
+          "total": 4,
+          "good": 4,
+          "pct": 100,
+          "signed": 12.000000000000455,
+          "absolute": 12.000000000000455,
+          "meanHz": 4.719846821421243,
+          "sigma": 0,
+          "times": [
+            3860,
+            9500,
+            17960,
+            23600
+          ],
+          "alternate": false,
+          "tendency": "répétée"
+        },
+        {
+          "degree": 800,
+          "name": "Fa demi-dièse 5",
+          "frequency": 718.922799426084,
+          "context": "Hijaz · حجاز",
+          "total": 4,
+          "good": 4,
+          "pct": 100,
+          "signed": 12.000000000000455,
+          "absolute": 12.000000000000455,
+          "meanHz": 5.000503518324649,
+          "sigma": 0,
+          "times": [
+            4800,
+            8560,
+            18900,
+            22660
+          ],
+          "alternate": false,
+          "tendency": "répétée"
+        },
+        {
+          "degree": 1000,
+          "name": "Sol demi-dièse 5",
+          "frequency": 806.9635580201107,
+          "context": "Hijaz · حجاز",
+          "total": 4,
+          "good": 4,
+          "pct": 100,
+          "signed": 11.999999999999034,
+          "absolute": 11.999999999999034,
+          "meanHz": 5.612875421756371,
+          "sigma": 0.00016518123698891423,
+          "times": [
+            5740,
+            7620,
+            19840,
+            21720
+          ],
+          "alternate": false,
+          "tendency": "répétée"
+        },
+        {
+          "degree": 0,
+          "name": "La demi-dièse 4",
+          "frequency": 452.8929841231365,
+          "context": "Hijaz · حجاز",
+          "total": 5,
+          "good": 5,
+          "pct": 100,
+          "signed": 11.99999999999875,
+          "absolute": 11.99999999999875,
+          "meanHz": 4.4101677499669,
+          "sigma": 6.607249479556569e-05,
+          "times": [
+            100,
+            6680,
+            13260,
+            20780,
+            27360
+          ],
+          "alternate": false,
+          "tendency": "répétée"
+        }
+      ],
+      "exercise": null,
+      "modalCoverage": 70
+    },
+    "performanceKey": "[\"2026.12.23-performance-4\",\"2026.12.25-calibrated-modes-9\",\"Qanoun\",\"hijaz\",4,0,[0,100,400,500,700,800,1000],[850,1050],440,\"free\",null,\"libre\",{\"degrees\":35,\"transitions\":30,\"phrases\":20,\"conclusions\":15},[],[],\"pitch|modal|stability\",70]",
+    "performanceVersion": "2026.12.23-performance-4",
+    "id": "ex_my2a3m9l_1tv97r1l",
+    "audio": true,
+    "audioRequested": true,
+    "analysisId": "ex_my2a3m9l_1tv97r1l",
+    "analysisVersion": 4,
+    "coherence": 78,
+    "stability": 100,
+    "modalHypothesis": "Hijaz · حجاز",
+    "modalAmbiguous": true,
+    "source": "fichier",
+    "rules": "2026.12.25-calibrated-modes-9"
+  }
+}

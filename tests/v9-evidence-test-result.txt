@@ -1,0 +1,2 @@
+PASS: plain Nahawand, ambiguous shared pitches, diagnostic Bayati and Kurd jins, no transition across gap, full Nahawand scale best fit.
+PASS: audio réel 24.23 s / 565 fenêtres, 17 notes stables / 5.501 s, couverture 23%, spectre complexe 52%, aucun jins classé, aucun changement de jins, pas de candidat modulation, indice non calculé. Référence Do/Nahawand conservée, carte et bilan concordants, relecture ciblée via pont natif simulé, archive V9.

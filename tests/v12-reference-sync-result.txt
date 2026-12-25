@@ -1,0 +1,5 @@
+PASS: V11 bug recreated with existing Hijaz archive; V12 migrates active profile and Studio agrees.
+PASS: Carte → Studio and Studio → Carte, including tradition, tonic and instrument.
+PASS: app reload retains latest profile; old Hijaz archive does not overwrite Bayati.
+PASS: archive read-only, no silent profile reset; explicit reuse restores the archive maqam and tonic.
+PASS: import from Carte uses Hijaz in actual report; Studio shows Hijaz and 28 measured notes, V11 modulation/curve preserved.

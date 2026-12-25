@@ -1,0 +1,16 @@
+PASS: V1 screenshot examples Mi -39¢ and Si -38¢ classified close to the Rasd/Rast model (11¢, 12¢ from demi-bémols).
+PASS: report shows measured/reference Hz, reports near notes separately and avoids rhythm penalties in taqsim.
+PASS: uncalibrated Tunisian mode stays descriptive, does not invent a score.
+PASS: user-defined and learned intonation stored; learned second degree 142 cents.
+PASS: demo and reference learning excluded from saved performance history.
+PASS: exact exercise sequence and one wrong note yield 80%, then 100%; comparable progress +20 points.
+PASS: different instrument starts a separate comparison series.
+PASS: silent attempt saved as insufficient measurement, not false 0%.
+PASS: each completed exercise attempt recorded separately, WAV availability stored independently.
+PASS: Kurd → Nahawand → Hijaz, no direct edge; documented example alteration labelled conditional.
+PASS: classified and ambiguous durations add up; classified percentages sum to 100%. [{"id":"nahawand","name":"Nahawand","ms":4450,"pct":66.66666666666667},{"id":"kurd","name":"Kurd","ms":2225,"pct":33.333333333333336}]
+PASS: plausible modal alternatives; no hypothesis on isolated two notes.
+PASS: weighted score and coverage bounds.
+PASS: daily/monthly aggregation averages same-series exercise scores.
+PASS: two advanced exercises generated from modal structure.
+PASS: V4 modal reports attached to existing exercise records.

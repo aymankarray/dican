@@ -1,0 +1,1 @@
+PASS: imported original linked to analysis ID, replay selector, play/pause/stop, seek, jump to suspect passage, opt-out and cancelled selection; no JS errors. Native bridge mocked, no actual Android audio playback tested.

@@ -1,0 +1,2 @@
+Synthetic usage: [{'id': 'nahawand', 'name': 'Nahawand', 'ms': 20825, 'pct': 70}, {'id': 'kurd', 'name': 'Kurd', 'ms': 5950, 'pct': 20}, {'id': 'bayati', 'name': 'Bayati', 'ms': 2975, 'pct': 10}]
+PASS: V6 UI, 70/20/10 synthetic classification with contextual intonation, 80% guided exercise, adaptive phrase, archive and daily per-skill chart, no JS errors.

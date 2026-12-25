@@ -1,0 +1,1 @@
+PASS: harmonic ignored; two independent synthetic frequencies signal possible overlap (522.18017578125 Hz).

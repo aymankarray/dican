@@ -1,0 +1,243 @@
+{
+  "repeats": 0,
+  "returns": 0,
+  "outside": 0,
+  "ruleVersion": "2026.12.25-calibrated-modes-9",
+  "date": "2026-12-25T00:55:07.557Z",
+  "source": "fichier",
+  "config": {
+    "scale": "hijaz",
+    "label": "Hijaz · حجاز",
+    "root": 4,
+    "shift": 0,
+    "instrument": "Qanoun",
+    "practice": "free",
+    "bpm": 90,
+    "a": 440,
+    "steps": [
+      0,
+      100,
+      400,
+      500,
+      700,
+      800,
+      1000
+    ],
+    "alternates": [
+      850,
+      1050
+    ],
+    "personal": false,
+    "oriental": true,
+    "group": "ar",
+    "desc": "Jins Hijaz sur la tonique, autres ajnās possibles en haut."
+  },
+  "events": [],
+  "usage": [],
+  "segments": [],
+  "transitions": [],
+  "classified": 0,
+  "ambiguous": 0,
+  "dominant": null,
+  "hypotheses": [],
+  "confidenceMargin": null,
+  "uncertain": true,
+  "quality": {
+    "stableMs": 0,
+    "duration": 3950,
+    "coverage": 0,
+    "complex": 0,
+    "unique": 0,
+    "adequate": false,
+    "reason": "no-notes"
+  },
+  "tonicEstimate": null,
+  "modalCandidates": [],
+  "modePath": {
+    "segments": [],
+    "transitions": [],
+    "method": "local",
+    "rapidCount": 0,
+    "local": {
+      "segments": [],
+      "transitions": []
+    }
+  },
+  "pitchTrace": [],
+  "frameDiagnostics": {
+    "quiet": 80,
+    "noPitch": 0,
+    "complex": 0,
+    "admitted": 0
+  },
+  "referenceMode": "Hijaz · حجاز",
+  "scores": {
+    "parts": {
+      "degrees": null,
+      "transitions": null,
+      "phrases": null,
+      "conclusions": null
+    },
+    "score": null,
+    "coverage": 0
+  },
+  "weights": {
+    "degrees": 35,
+    "transitions": 30,
+    "phrases": 20,
+    "conclusions": 15
+  },
+  "stability": null,
+  "complexFrames": 0,
+  "totalFrames": 80,
+  "alternatives": [
+    {
+      "title": "Phrase de retour à la tonique",
+      "explanation": "Exercice original utilisant les degrés du modèle, à interpréter librement.",
+      "notes": [
+        {
+          "name": "Ré 4",
+          "hz": 293.6647679174076
+        },
+        {
+          "name": "Mi♭ 4",
+          "hz": 311.1269837220809
+        },
+        {
+          "name": "Fa♯ 4",
+          "hz": 369.9944227116344
+        },
+        {
+          "name": "Mi♭ 4",
+          "hz": 311.1269837220809
+        },
+        {
+          "name": "Ré 4",
+          "hz": 293.6647679174076
+        }
+      ],
+      "compatibility": 100
+    },
+    {
+      "title": "Varier la conclusion",
+      "explanation": "Explorer une descente par degrés voisins jusqu’au repère principal.",
+      "notes": [
+        {
+          "name": "Sol 4",
+          "hz": 391.99543598174927
+        },
+        {
+          "name": "Fa♯ 4",
+          "hz": 369.9944227116344
+        },
+        {
+          "name": "Mi♭ 4",
+          "hz": 311.1269837220809
+        },
+        {
+          "name": "Ré 4",
+          "hz": 293.6647679174076
+        }
+      ],
+      "compatibility": 100
+    }
+  ],
+  "settings": {
+    "weights": {
+      "degrees": 35,
+      "transitions": 30,
+      "phrases": 20,
+      "conclusions": 15
+    },
+    "tolerances": {},
+    "customEdges": []
+  },
+  "duration": 3950,
+  "modalChoice": null,
+  "performance": {
+    "version": "2026.12.23-performance-4",
+    "parts": {
+      "pitch": null,
+      "modal": null,
+      "rhythm": null,
+      "transition": null,
+      "stability": null
+    },
+    "score": null,
+    "coverage": 0,
+    "mask": "",
+    "quality": {
+      "stableMs": 0,
+      "duration": 3950,
+      "coverage": 0,
+      "complex": 0,
+      "unique": 0,
+      "adequate": false,
+      "reason": "no-notes"
+    },
+    "noteCount": 0,
+    "referenceCount": 0,
+    "classifiedMs": 0,
+    "ambiguousMs": 0,
+    "classCoverage": null,
+    "degrees": [],
+    "exercise": null,
+    "modalCoverage": 0
+  },
+  "historyRecord": {
+    "v": 4,
+    "date": "2026-12-25T00:55:07.559Z",
+    "instrument": "Qanoun",
+    "scale": "Hijaz · حجاز",
+    "rootName": "Ré",
+    "notes": 0,
+    "seconds": 4,
+    "pitch": null,
+    "scaleScore": null,
+    "rhythm": null,
+    "exerciseName": "Analyse de fichier",
+    "performance": {
+      "version": "2026.12.23-performance-4",
+      "parts": {
+        "pitch": null,
+        "modal": null,
+        "rhythm": null,
+        "transition": null,
+        "stability": null
+      },
+      "score": null,
+      "coverage": 0,
+      "mask": "",
+      "quality": {
+        "stableMs": 0,
+        "duration": 3950,
+        "coverage": 0,
+        "complex": 0,
+        "unique": 0,
+        "adequate": false,
+        "reason": "no-notes"
+      },
+      "noteCount": 0,
+      "referenceCount": 0,
+      "classifiedMs": 0,
+      "ambiguousMs": 0,
+      "classCoverage": null,
+      "degrees": [],
+      "exercise": null,
+      "modalCoverage": 0
+    },
+    "performanceKey": "[\"2026.12.23-performance-4\",\"2026.12.25-calibrated-modes-9\",\"Qanoun\",\"hijaz\",4,0,[0,100,400,500,700,800,1000],[850,1050],440,\"free\",null,\"libre\",{\"degrees\":35,\"transitions\":30,\"phrases\":20,\"conclusions\":15},[],[],\"\",0]",
+    "performanceVersion": "2026.12.23-performance-4",
+    "id": "ex_my2a3ms4_nqbm1ba9",
+    "audio": true,
+    "audioRequested": true,
+    "analysisId": "ex_my2a3ms4_nqbm1ba9",
+    "analysisVersion": 4,
+    "coherence": null,
+    "stability": null,
+    "modalHypothesis": null,
+    "modalAmbiguous": true,
+    "source": "fichier",
+    "rules": "2026.12.25-calibrated-modes-9"
+  }
+}

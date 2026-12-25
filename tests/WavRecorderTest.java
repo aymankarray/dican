@@ -1,0 +1,3 @@
+package com.dilcan.musicai;
+import java.io.File;import java.io.RandomAccessFile;
+public class WavRecorderTest {public static void main(String[] args)throws Exception{File f=File.createTempFile("dilcan", ".wav");try(WavRecorder w=new WavRecorder(f,22050)){w.append(new short[]{0,32767,-32768,1000},4);}try(RandomAccessFile r=new RandomAccessFile(f,"r")){if(r.length()!=52)throw new AssertionError();byte[] h=new byte[4];r.readFully(h);if(!new String(h,"US-ASCII").equals("RIFF"))throw new AssertionError();r.seek(40);if(r.readUnsignedByte()!=8)throw new AssertionError();r.seek(48);if(r.readUnsignedByte()!=0||r.readUnsignedByte()!=128)throw new AssertionError();}f.delete();System.out.println("PASS: RIFF/WAV 16-bit PCM header and sample encoding");}}

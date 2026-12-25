@@ -1,0 +1,7 @@
+fixture events 29 quality {'stableMs': 25878, 'duration': 29013, 'coverage': 89, 'complex': 0, 'unique': 9, 'adequate': True, 'reason': 'adequate'} phases [('hijaz', 'Ré', 256, 15360), ('bayati', 'Ré', 15488, 28800)] changes [('hijaz', 'bayati', 'Ré', 'Ré', 15488)]
+PASS: family separation, route on map & bilan, saved history, listening at measured timestamp (mock bridge).
+same events 29 quality {'stableMs': 25878, 'duration': 29013, 'coverage': 89, 'complex': 0, 'unique': 7, 'adequate': True, 'reason': 'adequate'} phases [('hijaz', 'Ré', 256, 28800)] changes []
+silence events 0 quality {'stableMs': 0, 'duration': 3968, 'coverage': 0, 'complex': 0, 'unique': 0, 'adequate': False, 'reason': 'no-notes'} phases [] changes []
+weak events 30 quality {'stableMs': 21697, 'duration': 29013, 'coverage': 75, 'complex': 0, 'unique': 9, 'adequate': True, 'reason': 'adequate'} phases [('hijaz', 'Ré', 256, 14250), ('bayati', 'Ré', 15488, 28672)] changes [('hijaz', 'bayati', 'Ré', 'Ré', 15488)]
+transposed events 30 quality {'stableMs': 25924, 'duration': 29013, 'coverage': 89, 'complex': 0, 'unique': 9, 'adequate': True, 'reason': 'adequate'} phases [('hijaz', 'Ré', 256, 14378), ('bayati', 'Sol', 15488, 28800)] changes [('hijaz', 'bayati', 'Ré', 'Sol', 15488)]
+PASS: all audio cases; no false modulation on same maqam or silence. Weak signal tested; transposed tonic switch tested.

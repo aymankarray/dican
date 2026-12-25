@@ -1,0 +1,72 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:1:1-10:12
+INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:1:1-10:12
+INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:1:1-10:12
+INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:1:1-10:12
+	package
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:1:70-98
+		INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml
+	android:versionName
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:1:124-150
+		INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:1:11-69
+	android:versionCode
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:1:99-123
+		INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml
+uses-sdk
+ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:2:5-73
+INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:2:5-73
+INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:2:5-73
+	android:targetSdkVersion
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:2:42-71
+		INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:2:15-41
+		INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:3:5-70
+	android:name
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:3:22-68
+uses-feature#android.hardware.microphone
+ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:4:5-88
+	android:required
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:4:62-86
+	android:name
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:4:19-61
+application
+ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:5-9:19
+INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:5-9:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml
+	android:supportsRtl
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:207-233
+	android:label
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:18-49
+	android:icon
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:50-83
+	android:allowBackup
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:142-169
+	android:theme
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:84-141
+	android:usesCleartextTraffic
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:170-206
+activity#com.dilcan.musicai.MainActivity
+ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:6:9-8:20
+	android:exported
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:6:48-71
+	android:configChanges
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:6:72-118
+	android:name
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:6:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:13-154
+action#android.intent.action.MAIN
+ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:28-79
+	android:name
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:36-77
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:79-138
+	android:name
+		ADDED from C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:89-136

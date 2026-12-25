@@ -1,0 +1,62 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.dilcan.musicai"
+4    android:versionCode="12"
+5    android:versionName="12.0" >
+6
+7    <uses-sdk
+7-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:2:5-73
+8        android:minSdkVersion="23"
+8-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:2:15-41
+9        android:targetSdkVersion="34" />
+9-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:2:42-71
+10
+11    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+11-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:3:5-70
+11-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:3:22-68
+12
+13    <uses-feature
+13-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:4:5-88
+14        android:name="android.hardware.microphone"
+14-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:4:19-61
+15        android:required="false" />
+15-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:4:62-86
+16
+17    <application
+17-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:5-9:19
+18        android:allowBackup="false"
+18-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:142-169
+19        android:debuggable="true"
+20        android:extractNativeLibs="false"
+21        android:icon="@drawable/app_icon"
+21-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:50-83
+22        android:label="DILCAN Music AI"
+22-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:18-49
+23        android:supportsRtl="true"
+23-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:207-233
+24        android:theme="@android:style/Theme.Material.NoActionBar"
+24-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:84-141
+25        android:usesCleartextTraffic="false" >
+25-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:5:170-206
+26        <activity
+26-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:6:9-8:20
+27            android:name="com.dilcan.musicai.MainActivity"
+27-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:6:19-47
+28            android:configChanges="orientation|screenSize"
+28-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:6:72-118
+29            android:exported="true" >
+29-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:6:48-71
+30            <intent-filter>
+30-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:13-154
+31                <action android:name="android.intent.action.MAIN" />
+31-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:28-79
+31-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:36-77
+32
+33                <category android:name="android.intent.category.LAUNCHER" />
+33-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:79-138
+33-->C:\Users\msi\app\DILCAN-Music-AI-v12\app\src\main\AndroidManifest.xml:7:89-136
+34            </intent-filter>
+35        </activity>
+36    </application>
+37
+38</manifest>

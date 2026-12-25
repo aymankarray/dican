@@ -1,0 +1,1 @@
+PASS: 50 measured notes; actual path at cursor; 70/20/10 proportions; dynamic Bayati suggestions; audio-position sync; automatic return to map; Arabic summary; archive directly from Studio; no fabricated classifications; all-file import mock; microphone callbacks and archive restoration after reload. Native audio and Android chooser not physically tested.
